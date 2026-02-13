@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Valentine Week Messages</title>
+<style>
+  body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffe6f3, #ffd1d9);
+    color:#4a1a2f;
+  }
+  .container{
+    max-width: 600px;
+    margin: 30px auto;
+    background: rgba(255,255,255,0.8);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  }
+  h1{
+    text-align:center;
+    font-size: 2.2rem;
+    margin: 10px 0;
+  }
+  .day{
+    background: #fff;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 12px 0;
+    border: 2px solid #ff8fbf;
+  }
+  .day h2{
+    margin:0;
+    font-size:1.1rem;
+  }
+  .day p{
+    margin: 8px 0 0;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+  .heart{
+    text-align:center;
+    font-size: 2.5rem;
+    margin-top: 10px;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>❤️ Valentine Week Messages ❤️</h1>
+
+    <div class="day">
+      <h2>Rose Day</h2>
+      <p>My love, you are my rose 🌹. You make my life beautiful and bright.</p>
+    </div>
+
+    <div class="day">
+      <h2>Propose Day</h2>
+      <p>Every day with you feels like a dream. Will you be mine forever?</p>
+    </div>
+
+    <div class="day">
+      <h2>Chocolate Day</h2>
+      <p>You are sweeter than any chocolate 🍫. I love you more than words.</p>
+    </div>
+
+    <div class="day">
+      <h2>Teddy Day</h2>
+      <p>I want to hold you like a teddy bear and never let go 🧸.</p>
+    </div>
+
+    <div class="day">
+      <h2>Promise Day</h2>
+      <p>I promise to love you, support you, and cherish you always.</p>
+    </div>
+
+    <div class="day">
+      <h2>Hug Day</h2>
+      <p>All I want is your hug. It makes everything feel perfect.</p>
+    </div>
+
+    <div class="day">
+      <h2>Kiss Day</h2>
+      <p>Your kiss is my favorite thing in the world. I miss you.</p>
+    </div>
+
+    <div class="heart">💖💖💖</div>
+  </div>
+</body>
+</html>
